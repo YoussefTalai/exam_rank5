@@ -7,7 +7,7 @@ void set::insert(int v)
 }
 void set::insert(int *array, int size) 
 {
-    for(int i = 0 ; i <= size; i++)
+    for(int i = 0 ; i < size; i++)
     {
         // std::cout << "here set" << std::endl;
         insert(array[i]);
